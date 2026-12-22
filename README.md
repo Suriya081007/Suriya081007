@@ -22,7 +22,7 @@
 - Incident Detection and Response
 
 ## Projects
-- Coming Soon: Windows Event Log Analyzer
-
+- Windows Event Log Analyzer (https://github.com/Suriya081007/windows-event-log-analyzer) — Detects suspicious Windows security activity from event logs. [Live Demo](https://suriya081007.github.io/windows-event-log-analyzer/)
+- Phishing URL Detector (https://github.com/Suriya081007/phishing-url-detector) — Checks links for phishing signs and gives a risk score. [Live Demo](https://suriya081007.github.io/phishing-url-detector/)
 ## Career Goal
 To become a skilled SOC Analyst and contribute to cybersecurity.
