@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Suriya Narayanan 👋
 
-<!--
-**Suriya081007/Suriya081007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Cybersecurity Student | SRM Ramapuram
 
-Here are some ideas to get you started:
+🔐 Aspiring SOC Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Interested in Cybersecurity and Network Security.
+- Learning SOC operations, SIEM, Endpoint Security and Threat Detection.
+- Practicing Windows security monitoring and network analysis.
+- Developing my programming skills in Python, C and C++.
+
+## Technical Skills
+- Programming: C, Python, C++
+- Cybersecurity: Windows Security, Firewall, Endpoint Security
+- Networking: TCP/IP, DNS, Router, Switch
+- Tools: PowerShell, Cisco Packet Tracer
+
+## Current Learning
+- Security Operations Centre (SOC)
+- SIEM and Log Analysis
+- Incident Detection and Response
+
+## Projects
+- Coming Soon: Windows Event Log Analyzer
+
+## Career Goal
+To become a skilled SOC Analyst and contribute to cybersecurity.
